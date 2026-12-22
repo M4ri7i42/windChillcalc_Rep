@@ -98,29 +98,28 @@ namespace WindchillCalc
                             weatherScale = "WCT classification says it's EXTREMELY warm!...";
                         }
 
-
                         else if (WCT > 0) // A starcaise of if, else statements that determine how cold it according to a weather scale
 
                         {
                             weatherScale = "WCT classification says it's warm...";
                         }
 
-                        else if (WCT > -25 && WCT <= 0)
+                        else if (WCT > -25) // Between 0 and -24
                         {
                             weatherScale = "WCT classification says it's cold!";
                         }
 
-                        else if (WCT > -35 && WCT <= -25)
+                        else if (WCT >= -35) // Between -25 and -35
                         {
                             weatherScale = "WCT classification says it's VERY cold!";
                         }
 
-                        else if (WCT > -60 && WCT <= -35)
+                        else if (WCT >= -60) // Between -35 and -60
                         {
                             weatherScale = "WCT classification says there's risk for frostbite!";
                         }
 
-                        else
+                        else // Any WCT below -60
                         {
                             weatherScale = "WCT classification says there's a BIG risk for frostbite!";
                         }
